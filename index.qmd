@@ -1,0 +1,12 @@
+---
+title: "Lab 5"
+---
+
+The guy next to me is making a hate website about me for no reason. I think he should fail the course.
+
+Check out this video to see my response: <https://www.youtube.com/shorts/cGw-8FrRT1E>
+![He said what about me?!?](https://i.redd.it/pmdl05ffe5881.jpg){width=100% fig-cap="Kermit the Frog"}
+
+This is a Quarto website.
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
